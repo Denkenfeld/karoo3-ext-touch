@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ExtensionInfo
+    id="karoo-shifter"
+    displayName="@string/app_name"
+    icon="@drawable/ic_gear"
+    scansDevices="false">
+    <DataType
+        typeId="virtual-gear"
+        displayName="@string/gear_name"
+        description="@string/gear_desc"
+        graphical="true"
+        icon="@drawable/ic_gear" />
+    <BonusAction
+        actionId="shift-up"
+        displayName="@string/action_shift_up" />
+    <BonusAction
+        actionId="shift-down"
+        displayName="@string/action_shift_down" />
+</ExtensionInfo>
